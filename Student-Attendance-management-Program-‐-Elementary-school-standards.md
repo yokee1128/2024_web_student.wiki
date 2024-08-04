@@ -74,7 +74,7 @@ Category name
 
 
 # IF HAVE TIME
-<img width="1353" alt="image" src="https://github.com/user-attachments/assets/1774852a-cce4-43dd-9200-1abf6c41ed7e">
+<img width="1353" alt="image" src="https://github.com/user-attachments/assets/d9c20cd0-ea74-48a9-bed9-54b46b11fb30">
 
 ### Sign-up 
 * Teacher can sign up
